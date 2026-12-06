@@ -1,3 +1,4 @@
+import { identifyUser, resetUser } from "@huyab/analytics";
 import React, { useEffect, useState } from "react";
 import {
   UploadCloud,
@@ -121,6 +122,11 @@ export default function App() {
       const data = await res.json();
       if (data.authenticated && data.user) {
         setUser(data.user);
+        void identifyUser({
+          id: data.user.id,
+          name: data.user.name ?? data.user.email,
+          email: data.user.email,
+        });
         fetchArtifacts();
       } else {
         setUser(null);
@@ -331,6 +337,7 @@ Then reply with the generated public link: ${appOrigin}/artifact/<uuid>`;
                 </div>
                 <a
                   href="/logout"
+                  onClick={() => void resetUser()}
                   className="p-2 rounded-lg text-fg-muted hover:text-rose-400 hover:bg-slate-800/80 transition-colors"
                   title="Sign out"
                 >
