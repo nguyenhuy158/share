@@ -22,10 +22,12 @@
     "e2e:prod": "E2E_BASE_URL=https://share.huyab.cfd node e2e/readonly-smoke.mjs"
   },
   "dependencies": {
+    "@huyab/analytics": "github:nguyenhuy158/kit#v0.6.3&path:packages/analytics",
     "@huyab/sso": "github:nguyenhuy158/kit#v0.2.0&path:packages/sso",
     "@tailwindcss/vite": "^4.0.0",
     "hono": "^4.12.27",
     "lucide-react": "^1.31.0",
+    "posthog-js": "^1.457.10",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "tailwindcss": "^4.0.0"
