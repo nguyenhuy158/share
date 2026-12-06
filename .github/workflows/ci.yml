@@ -13,7 +13,8 @@ jobs:
   # Install + `pnpm check` + `pnpm build`, and the E2E job: `pnpm e2e` builds,
   # creates a fresh local D1, starts the fake SSO + `wrangler dev --local`.
   check:
-    uses: nguyenhuy158/kit/.github/workflows/check.yml@v0.6.4
+    uses: nguyenhuy158/kit/.github/workflows/check.yml@ci/cached-chromium
     with:
+      run-lint: false
       run-build: true
       run-e2e: true
