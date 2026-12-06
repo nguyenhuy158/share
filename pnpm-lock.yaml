@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@huyab/analytics':
-        specifier: github:nguyenhuy158/kit#v0.6.3&path:packages/analytics
-        version: https://codeload.github.com/nguyenhuy158/kit/tar.gz/42dfcbfc68ad4c7765f2a33f8f84863d5c5d9bb9#path:packages/analytics(posthog-js@1.457.10(@types/react@19.2.18)(react@19.2.8))
+        specifier: github:nguyenhuy158/kit#v0.6.6&path:packages/analytics
+        version: https://codeload.github.com/nguyenhuy158/kit/tar.gz/85c00cd175ae3b7cc013622570fcdf60a5a02952#path:packages/analytics(posthog-js@1.457.10(@types/react@19.2.18)(react@19.2.8))
       '@huyab/sso':
         specifier: github:nguyenhuy158/kit#v0.2.0&path:packages/sso
         version: https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a#path:packages/sso(hono@4.13.7)
@@ -577,9 +577,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/42dfcbfc68ad4c7765f2a33f8f84863d5c5d9bb9#path:packages/analytics':
-    resolution: {gitHosted: true, path: packages/analytics, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/42dfcbfc68ad4c7765f2a33f8f84863d5c5d9bb9}
-    version: 0.1.3
+  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/85c00cd175ae3b7cc013622570fcdf60a5a02952#path:packages/analytics':
+    resolution: {gitHosted: true, integrity: sha512-Oc/0vue7NwZuQGzEckWCZfCcd1f/YSOymnTKaSv9FOh2ATG6nNaOapwhEpAH1/qWz1Dl2cYJbVLNnDpzjUkw3w==, path: packages/analytics, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/85c00cd175ae3b7cc013622570fcdf60a5a02952}
+    version: 0.1.4
     peerDependencies:
       posthog-js: ^1
     peerDependenciesMeta:
@@ -587,16 +587,16 @@ packages:
         optional: true
 
   '@huyab/config@https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a#path:packages/config':
-    resolution: {gitHosted: true, path: packages/config, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a}
+    resolution: {gitHosted: true, integrity: sha512-WqOvi2mfcB25roBma1epn7KAdWNLkA1O9pC2XDesQeqkjdzZxltmlkB82xqdAXh8ExQYL8tsMNwSaAunVNMgnw==, path: packages/config, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a}
     version: 0.1.0
 
   '@huyab/e2e@https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a#path:packages/e2e':
-    resolution: {gitHosted: true, path: packages/e2e, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a}
+    resolution: {gitHosted: true, integrity: sha512-WqOvi2mfcB25roBma1epn7KAdWNLkA1O9pC2XDesQeqkjdzZxltmlkB82xqdAXh8ExQYL8tsMNwSaAunVNMgnw==, path: packages/e2e, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a}
     version: 0.1.0
     engines: {node: '>=22'}
 
   '@huyab/sso@https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a#path:packages/sso':
-    resolution: {gitHosted: true, path: packages/sso, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a}
+    resolution: {gitHosted: true, integrity: sha512-WqOvi2mfcB25roBma1epn7KAdWNLkA1O9pC2XDesQeqkjdzZxltmlkB82xqdAXh8ExQYL8tsMNwSaAunVNMgnw==, path: packages/sso, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a}
     version: 0.1.0
     peerDependencies:
       hono: ^4
@@ -1842,7 +1842,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/42dfcbfc68ad4c7765f2a33f8f84863d5c5d9bb9#path:packages/analytics(posthog-js@1.457.10(@types/react@19.2.18)(react@19.2.8))':
+  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/85c00cd175ae3b7cc013622570fcdf60a5a02952#path:packages/analytics(posthog-js@1.457.10(@types/react@19.2.18)(react@19.2.8))':
     optionalDependencies:
       posthog-js: 1.457.10(@types/react@19.2.18)(react@19.2.8)
 
